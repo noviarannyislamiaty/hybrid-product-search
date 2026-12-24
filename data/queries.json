@@ -1,0 +1,733 @@
+[
+  {
+    "qid": "Q01",
+    "query": "blue velvet sofa",
+    "type": "exact",
+    "intent": {
+      "category": "sofa",
+      "color": "blue",
+      "material": "velvet"
+    },
+    "n_grade3": 2,
+    "n_grade2": 20,
+    "n_grade1": 39
+  },
+  {
+    "qid": "Q02",
+    "query": "oak coffee table",
+    "type": "exact",
+    "intent": {
+      "category": "coffee table",
+      "material": "oak"
+    },
+    "n_grade3": 13,
+    "n_grade2": 57,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q03",
+    "query": "wool area rug",
+    "type": "exact",
+    "intent": {
+      "category": "rug",
+      "material": "wool"
+    },
+    "n_grade3": 17,
+    "n_grade2": 43,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q04",
+    "query": "cast iron skillet",
+    "type": "exact",
+    "intent": {
+      "category": "frying pan",
+      "material": "cast iron"
+    },
+    "n_grade3": 13,
+    "n_grade2": 42,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q05",
+    "query": "ceramic table lamp",
+    "type": "exact",
+    "intent": {
+      "category": "table lamp",
+      "material": "ceramic"
+    },
+    "n_grade3": 12,
+    "n_grade2": 54,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q06",
+    "query": "linen duvet cover",
+    "type": "exact",
+    "intent": {
+      "category": "duvet cover",
+      "material": "linen"
+    },
+    "n_grade3": 22,
+    "n_grade2": 44,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q07",
+    "query": "rattan storage basket",
+    "type": "exact",
+    "intent": {
+      "category": "storage basket",
+      "material": "rattan"
+    },
+    "n_grade3": 13,
+    "n_grade2": 37,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q08",
+    "query": "brass wall mirror",
+    "type": "exact",
+    "intent": {
+      "category": "wall mirror",
+      "material": "brass"
+    },
+    "n_grade3": 15,
+    "n_grade2": 39,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q09",
+    "query": "glass vase",
+    "type": "exact",
+    "intent": {
+      "category": "vase",
+      "material": "glass"
+    },
+    "n_grade3": 26,
+    "n_grade2": 46,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q10",
+    "query": "stoneware mug",
+    "type": "exact",
+    "intent": {
+      "category": "mug",
+      "material": "stoneware"
+    },
+    "n_grade3": 19,
+    "n_grade2": 37,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q11",
+    "query": "metal bookshelf",
+    "type": "exact",
+    "intent": {
+      "category": "bookshelf",
+      "material": "metal"
+    },
+    "n_grade3": 12,
+    "n_grade2": 37,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q12",
+    "query": "velvet throw pillow",
+    "type": "exact",
+    "intent": {
+      "category": "throw pillow",
+      "material": "velvet"
+    },
+    "n_grade3": 18,
+    "n_grade2": 49,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q13",
+    "query": "bamboo bath towel",
+    "type": "exact",
+    "intent": {
+      "category": "bath towel",
+      "material": "bamboo"
+    },
+    "n_grade3": 33,
+    "n_grade2": 30,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q14",
+    "query": "leather armchair",
+    "type": "exact",
+    "intent": {
+      "category": "armchair",
+      "material": "leather"
+    },
+    "n_grade3": 16,
+    "n_grade2": 44,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q15",
+    "query": "industrial floor lamp",
+    "type": "exact",
+    "intent": {
+      "category": "floor lamp",
+      "style": "industrial"
+    },
+    "n_grade3": 9,
+    "n_grade2": 58,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q16",
+    "query": "navy couch",
+    "type": "synonym",
+    "intent": {
+      "category": "sofa",
+      "color": "blue"
+    },
+    "n_grade3": 7,
+    "n_grade2": 54,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q17",
+    "query": "grey carpet",
+    "type": "synonym",
+    "intent": {
+      "category": "rug",
+      "color": "grey"
+    },
+    "n_grade3": 4,
+    "n_grade2": 56,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q18",
+    "query": "gray linen drapes",
+    "type": "synonym",
+    "intent": {
+      "category": "curtain",
+      "color": "grey",
+      "material": "linen"
+    },
+    "n_grade3": 3,
+    "n_grade2": 19,
+    "n_grade1": 37
+  },
+  {
+    "qid": "Q19",
+    "query": "green coffee cup",
+    "type": "synonym",
+    "intent": {
+      "category": "mug",
+      "color": "green"
+    },
+    "n_grade3": 6,
+    "n_grade2": 50,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q20",
+    "query": "wool throw",
+    "type": "synonym",
+    "intent": {
+      "category": "throw blanket",
+      "material": "wool"
+    },
+    "n_grade3": 20,
+    "n_grade2": 50,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q21",
+    "query": "yellow cushion",
+    "type": "synonym",
+    "intent": {
+      "category": "throw pillow",
+      "color": "yellow"
+    },
+    "n_grade3": 5,
+    "n_grade2": 62,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q22",
+    "query": "stainless steel saute pan",
+    "type": "synonym",
+    "intent": {
+      "category": "frying pan",
+      "material": "stainless steel"
+    },
+    "n_grade3": 20,
+    "n_grade2": 35,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q23",
+    "query": "oak bookcase",
+    "type": "synonym",
+    "intent": {
+      "category": "bookshelf",
+      "material": "oak"
+    },
+    "n_grade3": 16,
+    "n_grade2": 33,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q24",
+    "query": "cotton laundry hamper",
+    "type": "synonym",
+    "intent": {
+      "category": "storage basket",
+      "material": "cotton"
+    },
+    "n_grade3": 14,
+    "n_grade2": 36,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q25",
+    "query": "white comforter cover",
+    "type": "synonym",
+    "intent": {
+      "category": "duvet cover",
+      "color": "white"
+    },
+    "n_grade3": 5,
+    "n_grade2": 61,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q26",
+    "query": "red settee",
+    "type": "synonym",
+    "intent": {
+      "category": "sofa",
+      "color": "red"
+    },
+    "n_grade3": 4,
+    "n_grade2": 57,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q27",
+    "query": "standing lamp brass",
+    "type": "synonym",
+    "intent": {
+      "category": "floor lamp",
+      "material": "brass"
+    },
+    "n_grade3": 20,
+    "n_grade2": 47,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q28",
+    "query": "pink accent chair",
+    "type": "synonym",
+    "intent": {
+      "category": "armchair",
+      "color": "pink"
+    },
+    "n_grade3": 10,
+    "n_grade2": 50,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q29",
+    "query": "black work table",
+    "type": "synonym",
+    "intent": {
+      "category": "desk",
+      "color": "black"
+    },
+    "n_grade3": 10,
+    "n_grade2": 59,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q30",
+    "query": "beige jute carpet",
+    "type": "synonym",
+    "intent": {
+      "category": "rug",
+      "color": "beige",
+      "material": "jute"
+    },
+    "n_grade3": 1,
+    "n_grade2": 18,
+    "n_grade1": 41
+  },
+  {
+    "qid": "Q31",
+    "query": "velvat sofa",
+    "type": "typo",
+    "intent": {
+      "category": "sofa",
+      "material": "velvet"
+    },
+    "n_grade3": 17,
+    "n_grade2": 44,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q32",
+    "query": "cofee table marbel",
+    "type": "typo",
+    "intent": {
+      "category": "coffee table",
+      "material": "marble"
+    },
+    "n_grade3": 25,
+    "n_grade2": 45,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q33",
+    "query": "scented candel",
+    "type": "typo",
+    "intent": {
+      "category": "scented candle"
+    },
+    "n_grade3": 53,
+    "n_grade2": 0,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q34",
+    "query": "linnen curtian",
+    "type": "typo",
+    "intent": {
+      "category": "curtain",
+      "material": "linen"
+    },
+    "n_grade3": 15,
+    "n_grade2": 44,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q35",
+    "query": "porcelin dinner plate",
+    "type": "typo",
+    "intent": {
+      "category": "dinner plate",
+      "material": "porcelain"
+    },
+    "n_grade3": 21,
+    "n_grade2": 45,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q36",
+    "query": "bleu rug",
+    "type": "typo",
+    "intent": {
+      "category": "rug",
+      "color": "blue"
+    },
+    "n_grade3": 5,
+    "n_grade2": 55,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q37",
+    "query": "wal clock oak",
+    "type": "typo",
+    "intent": {
+      "category": "wall clock",
+      "material": "oak"
+    },
+    "n_grade3": 24,
+    "n_grade2": 42,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q38",
+    "query": "knive set",
+    "type": "typo",
+    "intent": {
+      "category": "knife set"
+    },
+    "n_grade3": 62,
+    "n_grade2": 0,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q39",
+    "query": "rattn armchiar",
+    "type": "typo",
+    "intent": {
+      "category": "armchair",
+      "material": "rattan"
+    },
+    "n_grade3": 16,
+    "n_grade2": 44,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q40",
+    "query": "fleese throw blanket",
+    "type": "typo",
+    "intent": {
+      "category": "throw blanket",
+      "material": "fleece"
+    },
+    "n_grade3": 31,
+    "n_grade2": 39,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q41",
+    "query": "sofa under $600",
+    "type": "filter",
+    "intent": {
+      "category": "sofa",
+      "max_price": 600
+    },
+    "n_grade3": 29,
+    "n_grade2": 0,
+    "n_grade1": 32
+  },
+  {
+    "qid": "Q42",
+    "query": "rug under $100 in stock",
+    "type": "filter",
+    "intent": {
+      "category": "rug",
+      "max_price": 100,
+      "in_stock": true
+    },
+    "n_grade3": 15,
+    "n_grade2": 0,
+    "n_grade1": 45
+  },
+  {
+    "qid": "Q43",
+    "query": "green table lamp under $50",
+    "type": "filter",
+    "intent": {
+      "category": "table lamp",
+      "color": "green",
+      "max_price": 50
+    },
+    "n_grade3": 5,
+    "n_grade2": 22,
+    "n_grade1": 39
+  },
+  {
+    "qid": "Q44",
+    "query": "mug in stock",
+    "type": "filter",
+    "intent": {
+      "category": "mug",
+      "in_stock": true
+    },
+    "n_grade3": 47,
+    "n_grade2": 0,
+    "n_grade1": 9
+  },
+  {
+    "qid": "Q45",
+    "query": "desk between $200 and $400",
+    "type": "filter",
+    "intent": {
+      "category": "desk",
+      "min_price": 200,
+      "max_price": 400
+    },
+    "n_grade3": 31,
+    "n_grade2": 0,
+    "n_grade1": 38
+  },
+  {
+    "qid": "Q46",
+    "query": "bed frame over $700",
+    "type": "filter",
+    "intent": {
+      "category": "bed frame",
+      "min_price": 700
+    },
+    "n_grade3": 24,
+    "n_grade2": 0,
+    "n_grade1": 43
+  },
+  {
+    "qid": "Q47",
+    "query": "white bath towel under $30 in stock",
+    "type": "filter",
+    "intent": {
+      "category": "bath towel",
+      "color": "white",
+      "max_price": 30,
+      "in_stock": true
+    },
+    "n_grade3": 1,
+    "n_grade2": 24,
+    "n_grade1": 38
+  },
+  {
+    "qid": "Q48",
+    "query": "black floor lamp under $100",
+    "type": "filter",
+    "intent": {
+      "category": "floor lamp",
+      "color": "black",
+      "max_price": 100
+    },
+    "n_grade3": 5,
+    "n_grade2": 34,
+    "n_grade1": 28
+  },
+  {
+    "qid": "Q49",
+    "query": "dining chair in stock under $120",
+    "type": "filter",
+    "intent": {
+      "category": "dining chair",
+      "in_stock": true,
+      "max_price": 120
+    },
+    "n_grade3": 30,
+    "n_grade2": 0,
+    "n_grade1": 42
+  },
+  {
+    "qid": "Q50",
+    "query": "terracotta vase under $40",
+    "type": "filter",
+    "intent": {
+      "category": "vase",
+      "color": "red",
+      "max_price": 40
+    },
+    "n_grade3": 5,
+    "n_grade2": 41,
+    "n_grade1": 26
+  },
+  {
+    "qid": "Q51",
+    "query": "cozy wool blanket for the couch",
+    "type": "descriptive",
+    "intent": {
+      "category": "throw blanket",
+      "material": "wool"
+    },
+    "n_grade3": 20,
+    "n_grade2": 50,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q52",
+    "query": "pillow for my navy sofa",
+    "type": "descriptive",
+    "intent": {
+      "category": "throw pillow",
+      "color": "blue"
+    },
+    "n_grade3": 11,
+    "n_grade2": 56,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q53",
+    "query": "scandinavian dining chair oak",
+    "type": "descriptive",
+    "intent": {
+      "category": "dining chair",
+      "style": "scandinavian",
+      "material": "oak"
+    },
+    "n_grade3": 4,
+    "n_grade2": 29,
+    "n_grade1": 39
+  },
+  {
+    "qid": "Q54",
+    "query": "boho rattan mirror for hallway",
+    "type": "descriptive",
+    "intent": {
+      "category": "wall mirror",
+      "style": "boho",
+      "material": "rattan"
+    },
+    "n_grade3": 3,
+    "n_grade2": 16,
+    "n_grade1": 35
+  },
+  {
+    "qid": "Q55",
+    "query": "minimalist white desk for home office",
+    "type": "descriptive",
+    "intent": {
+      "category": "desk",
+      "style": "minimalist",
+      "color": "white"
+    },
+    "n_grade3": 1,
+    "n_grade2": 10,
+    "n_grade1": 58
+  },
+  {
+    "qid": "Q56",
+    "query": "rustic farmhouse wall clock",
+    "type": "descriptive",
+    "intent": {
+      "category": "wall clock",
+      "style": "farmhouse"
+    },
+    "n_grade3": 15,
+    "n_grade2": 51,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q57",
+    "query": "non stick pan for induction",
+    "type": "descriptive",
+    "intent": {
+      "category": "frying pan"
+    },
+    "n_grade3": 55,
+    "n_grade2": 0,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q58",
+    "query": "soft cotton sheets cover for bed",
+    "type": "descriptive",
+    "intent": {
+      "category": "duvet cover",
+      "material": "cotton"
+    },
+    "n_grade3": 28,
+    "n_grade2": 38,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q59",
+    "query": "bedside lamp with fabric shade",
+    "type": "descriptive",
+    "intent": {
+      "category": "table lamp"
+    },
+    "n_grade3": 66,
+    "n_grade2": 0,
+    "n_grade1": 0
+  },
+  {
+    "qid": "Q60",
+    "query": "coastal blue curtains for bedroom",
+    "type": "descriptive",
+    "intent": {
+      "category": "curtain",
+      "style": "coastal",
+      "color": "blue"
+    },
+    "n_grade3": 1,
+    "n_grade2": 9,
+    "n_grade1": 49
+  }
+]

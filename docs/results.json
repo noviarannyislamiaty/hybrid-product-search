@@ -1,0 +1,2635 @@
+{
+ "n_products": 1500,
+ "n_queries": 60,
+ "index_build_seconds": 0.7651031919999696,
+ "machine": "x86_64 / Python 3.13.18",
+ "modes": {
+  "bm25": {
+   "label": "BM25",
+   "ndcg10": 0.778955768041594,
+   "mrr": 0.8040598290598291,
+   "recall20": 0.677309438927086,
+   "by_type": {
+    "exact": {
+     "ndcg10": 0.9894347716452142,
+     "mrr": 1.0,
+     "recall20": 0.949673202614379
+    },
+    "synonym": {
+     "ndcg10": 0.7098226738760576,
+     "mrr": 0.78,
+     "recall20": 0.4246031746031746
+    },
+    "typo": {
+     "ndcg10": 0.6068705849011264,
+     "mrr": 0.5743589743589743,
+     "recall20": 0.47941176470588237
+    },
+    "filter": {
+     "ndcg10": 0.6371429827599977,
+     "mrr": 0.78,
+     "recall20": 0.625
+    },
+    "descriptive": {
+     "ndcg10": 0.8808348723065326,
+     "mrr": 0.8,
+     "recall20": 0.8980303030303031
+    }
+   },
+   "latency": {
+    "p50_ms": 0.29060700001082296,
+    "p95_ms": 0.3497136999669692,
+    "mean_ms": 0.2744326533293891,
+    "n": 300,
+    "qps_single_thread": 3643.881250529416
+   },
+   "top10_in_stock_rate": 0.8116666666666666,
+   "top10_mean_margin": 0.3088,
+   "per_query": [
+    {
+     "qid": "Q01",
+     "query": "blue velvet sofa",
+     "qtype": "exact",
+     "ndcg10": 0.9569724424042461,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q02",
+     "query": "oak coffee table",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q03",
+     "query": "wool area rug",
+     "qtype": "exact",
+     "ndcg10": 0.8861107236627898,
+     "mrr": 1.0,
+     "recall20": 0.4117647058823529
+    },
+    {
+     "qid": "Q04",
+     "query": "cast iron skillet",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q05",
+     "query": "ceramic table lamp",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q06",
+     "query": "linen duvet cover",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q07",
+     "query": "rattan storage basket",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q08",
+     "query": "brass wall mirror",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q09",
+     "query": "glass vase",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q10",
+     "query": "stoneware mug",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q11",
+     "query": "metal bookshelf",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q12",
+     "query": "velvet throw pillow",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 0.8333333333333334
+    },
+    {
+     "qid": "Q13",
+     "query": "bamboo bath towel",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q14",
+     "query": "leather armchair",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q15",
+     "query": "industrial floor lamp",
+     "qtype": "exact",
+     "ndcg10": 0.9984384086111778,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q16",
+     "query": "navy couch",
+     "qtype": "synonym",
+     "ndcg10": 0.5385609562196915,
+     "mrr": 0.2,
+     "recall20": 0.14285714285714285
+    },
+    {
+     "qid": "Q17",
+     "query": "grey carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.8031999959833046,
+     "mrr": 1.0,
+     "recall20": 0.5
+    },
+    {
+     "qid": "Q18",
+     "query": "gray linen drapes",
+     "qtype": "synonym",
+     "ndcg10": 0.5590710358309743,
+     "mrr": 0.0,
+     "recall20": 0.0
+    },
+    {
+     "qid": "Q19",
+     "query": "green coffee cup",
+     "qtype": "synonym",
+     "ndcg10": 0.7506476731939237,
+     "mrr": 1.0,
+     "recall20": 0.3333333333333333
+    },
+    {
+     "qid": "Q20",
+     "query": "wool throw",
+     "qtype": "synonym",
+     "ndcg10": 0.78180487222265,
+     "mrr": 1.0,
+     "recall20": 0.65
+    },
+    {
+     "qid": "Q21",
+     "query": "yellow cushion",
+     "qtype": "synonym",
+     "ndcg10": 0.18984762305015643,
+     "mrr": 0.16666666666666666,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q22",
+     "query": "stainless steel saute pan",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q23",
+     "query": "oak bookcase",
+     "qtype": "synonym",
+     "ndcg10": 0.9257857076266625,
+     "mrr": 1.0,
+     "recall20": 0.5
+    },
+    {
+     "qid": "Q24",
+     "query": "cotton laundry hamper",
+     "qtype": "synonym",
+     "ndcg10": 0.5543381521703316,
+     "mrr": 1.0,
+     "recall20": 0.14285714285714285
+    },
+    {
+     "qid": "Q25",
+     "query": "white comforter cover",
+     "qtype": "synonym",
+     "ndcg10": 0.7927151189711155,
+     "mrr": 1.0,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q26",
+     "query": "red settee",
+     "qtype": "synonym",
+     "ndcg10": 0.7383926693979339,
+     "mrr": 1.0,
+     "recall20": 0.25
+    },
+    {
+     "qid": "Q27",
+     "query": "standing lamp brass",
+     "qtype": "synonym",
+     "ndcg10": 0.9636452638863133,
+     "mrr": 1.0,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q28",
+     "query": "pink accent chair",
+     "qtype": "synonym",
+     "ndcg10": 0.6784871309430344,
+     "mrr": 1.0,
+     "recall20": 0.3
+    },
+    {
+     "qid": "Q29",
+     "query": "black work table",
+     "qtype": "synonym",
+     "ndcg10": 0.6715476763577279,
+     "mrr": 1.0,
+     "recall20": 0.3
+    },
+    {
+     "qid": "Q30",
+     "query": "beige jute carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.6992962322870433,
+     "mrr": 0.3333333333333333,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q31",
+     "query": "velvat sofa",
+     "qtype": "typo",
+     "ndcg10": 0.6172215139697831,
+     "mrr": 1.0,
+     "recall20": 0.29411764705882354
+    },
+    {
+     "qid": "Q32",
+     "query": "cofee table marbel",
+     "qtype": "typo",
+     "ndcg10": 0.5065087423180883,
+     "mrr": 0.3333333333333333,
+     "recall20": 0.25
+    },
+    {
+     "qid": "Q33",
+     "query": "scented candel",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q34",
+     "query": "linnen curtian",
+     "qtype": "typo",
+     "ndcg10": 0.0,
+     "mrr": 0.0,
+     "recall20": 0.0
+    },
+    {
+     "qid": "Q35",
+     "query": "porcelin dinner plate",
+     "qtype": "typo",
+     "ndcg10": 0.5820302416514407,
+     "mrr": 0.3333333333333333,
+     "recall20": 0.3
+    },
+    {
+     "qid": "Q36",
+     "query": "bleu rug",
+     "qtype": "typo",
+     "ndcg10": 0.53612343392999,
+     "mrr": 0.07692307692307693,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q37",
+     "query": "wal clock oak",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q38",
+     "query": "knive set",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q39",
+     "query": "rattn armchiar",
+     "qtype": "typo",
+     "ndcg10": 0.0,
+     "mrr": 0.0,
+     "recall20": 0.0
+    },
+    {
+     "qid": "Q40",
+     "query": "fleese throw blanket",
+     "qtype": "typo",
+     "ndcg10": 0.8268219171419618,
+     "mrr": 1.0,
+     "recall20": 0.55
+    },
+    {
+     "qid": "Q41",
+     "query": "sofa under $600",
+     "qtype": "filter",
+     "ndcg10": 0.8241857137189056,
+     "mrr": 1.0,
+     "recall20": 0.55
+    },
+    {
+     "qid": "Q42",
+     "query": "rug under $100 in stock",
+     "qtype": "filter",
+     "ndcg10": 0.4736226034179198,
+     "mrr": 0.5,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q43",
+     "query": "green table lamp under $50",
+     "qtype": "filter",
+     "ndcg10": 0.6670379680030226,
+     "mrr": 1.0,
+     "recall20": 0.8
+    },
+    {
+     "qid": "Q44",
+     "query": "mug in stock",
+     "qtype": "filter",
+     "ndcg10": 0.9454678958294701,
+     "mrr": 1.0,
+     "recall20": 0.9
+    },
+    {
+     "qid": "Q45",
+     "query": "desk between $200 and $400",
+     "qtype": "filter",
+     "ndcg10": 0.6589018029626319,
+     "mrr": 1.0,
+     "recall20": 0.55
+    },
+    {
+     "qid": "Q46",
+     "query": "bed frame over $700",
+     "qtype": "filter",
+     "ndcg10": 0.6722159593568474,
+     "mrr": 1.0,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q47",
+     "query": "white bath towel under $30 in stock",
+     "qtype": "filter",
+     "ndcg10": 0.4579367612051189,
+     "mrr": 0.2,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q48",
+     "query": "black floor lamp under $100",
+     "qtype": "filter",
+     "ndcg10": 0.8581862362111943,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q49",
+     "query": "dining chair in stock under $120",
+     "qtype": "filter",
+     "ndcg10": 0.5421340812899599,
+     "mrr": 1.0,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q50",
+     "query": "terracotta vase under $40",
+     "qtype": "filter",
+     "ndcg10": 0.271740805604906,
+     "mrr": 0.1,
+     "recall20": 0.2
+    },
+    {
+     "qid": "Q51",
+     "query": "cozy wool blanket for the couch",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 0.95
+    },
+    {
+     "qid": "Q52",
+     "query": "pillow for my navy sofa",
+     "qtype": "descriptive",
+     "ndcg10": 0.4288398090337664,
+     "mrr": 0.5,
+     "recall20": 0.36363636363636365
+    },
+    {
+     "qid": "Q53",
+     "query": "scandinavian dining chair oak",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q54",
+     "query": "boho rattan mirror for hallway",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q55",
+     "query": "minimalist white desk for home office",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q56",
+     "query": "rustic farmhouse wall clock",
+     "qtype": "descriptive",
+     "ndcg10": 0.5653947753157801,
+     "mrr": 0.25,
+     "recall20": 0.6666666666666666
+    },
+    {
+     "qid": "Q57",
+     "query": "non stick pan for induction",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q58",
+     "query": "soft cotton sheets cover for bed",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q59",
+     "query": "bedside lamp with fabric shade",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q60",
+     "query": "coastal blue curtains for bedroom",
+     "qtype": "descriptive",
+     "ndcg10": 0.8141141387157794,
+     "mrr": 0.25,
+     "recall20": 1.0
+    }
+   ]
+  },
+  "dense": {
+   "label": "Dense (LSA)",
+   "ndcg10": 0.7883691023761157,
+   "mrr": 0.8314672364672364,
+   "recall20": 0.6350412047103223,
+   "by_type": {
+    "exact": {
+     "ndcg10": 0.8989376799837574,
+     "mrr": 0.9666666666666667,
+     "recall20": 0.7538612368024132
+    },
+    "synonym": {
+     "ndcg10": 0.7025035105200411,
+     "mrr": 0.7851851851851852,
+     "recall20": 0.42603174603174604
+    },
+    "typo": {
+     "ndcg10": 0.892708286404464,
+     "mrr": 0.9076923076923077,
+     "recall20": 0.6890441176470589
+    },
+    "filter": {
+     "ndcg10": 0.5814410826897892,
+     "mrr": 0.6833333333333333,
+     "recall20": 0.5700000000000001
+    },
+    "descriptive": {
+     "ndcg10": 0.853903459406743,
+     "mrr": 0.77,
+     "recall20": 0.7813636363636364
+    }
+   },
+   "latency": {
+    "p50_ms": 3.0940885000063645,
+    "p95_ms": 3.174188700012337,
+    "mean_ms": 3.0981184733343525,
+    "n": 300,
+    "qps_single_thread": 322.77655248081885
+   },
+   "top10_in_stock_rate": 0.8383333333333334,
+   "top10_mean_margin": 0.3191,
+   "per_query": [
+    {
+     "qid": "Q01",
+     "query": "blue velvet sofa",
+     "qtype": "exact",
+     "ndcg10": 0.8783099902424529,
+     "mrr": 0.5,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q02",
+     "query": "oak coffee table",
+     "qtype": "exact",
+     "ndcg10": 0.7993894716181981,
+     "mrr": 1.0,
+     "recall20": 0.38461538461538464
+    },
+    {
+     "qid": "Q03",
+     "query": "wool area rug",
+     "qtype": "exact",
+     "ndcg10": 0.8861107236627898,
+     "mrr": 1.0,
+     "recall20": 0.4117647058823529
+    },
+    {
+     "qid": "Q04",
+     "query": "cast iron skillet",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q05",
+     "query": "ceramic table lamp",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q06",
+     "query": "linen duvet cover",
+     "qtype": "exact",
+     "ndcg10": 0.8441884824631554,
+     "mrr": 1.0,
+     "recall20": 0.3
+    },
+    {
+     "qid": "Q07",
+     "query": "rattan storage basket",
+     "qtype": "exact",
+     "ndcg10": 0.7507362615372718,
+     "mrr": 1.0,
+     "recall20": 0.46153846153846156
+    },
+    {
+     "qid": "Q08",
+     "query": "brass wall mirror",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q09",
+     "query": "glass vase",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q10",
+     "query": "stoneware mug",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q11",
+     "query": "metal bookshelf",
+     "qtype": "exact",
+     "ndcg10": 0.7507362615372718,
+     "mrr": 1.0,
+     "recall20": 0.75
+    },
+    {
+     "qid": "Q12",
+     "query": "velvet throw pillow",
+     "qtype": "exact",
+     "ndcg10": 0.7955352723822291,
+     "mrr": 1.0,
+     "recall20": 0.4444444444444444
+    },
+    {
+     "qid": "Q13",
+     "query": "bamboo bath towel",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q14",
+     "query": "leather armchair",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q15",
+     "query": "industrial floor lamp",
+     "qtype": "exact",
+     "ndcg10": 0.7790587363129929,
+     "mrr": 1.0,
+     "recall20": 0.5555555555555556
+    },
+    {
+     "qid": "Q16",
+     "query": "navy couch",
+     "qtype": "synonym",
+     "ndcg10": 0.5263800249511259,
+     "mrr": 0.1111111111111111,
+     "recall20": 0.2857142857142857
+    },
+    {
+     "qid": "Q17",
+     "query": "grey carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.7868181124946129,
+     "mrr": 1.0,
+     "recall20": 0.75
+    },
+    {
+     "qid": "Q18",
+     "query": "gray linen drapes",
+     "qtype": "synonym",
+     "ndcg10": 0.5305922759370191,
+     "mrr": 0.0,
+     "recall20": 0.0
+    },
+    {
+     "qid": "Q19",
+     "query": "green coffee cup",
+     "qtype": "synonym",
+     "ndcg10": 0.7208140651653974,
+     "mrr": 1.0,
+     "recall20": 0.3333333333333333
+    },
+    {
+     "qid": "Q20",
+     "query": "wool throw",
+     "qtype": "synonym",
+     "ndcg10": 0.70844095012329,
+     "mrr": 1.0,
+     "recall20": 0.65
+    },
+    {
+     "qid": "Q21",
+     "query": "yellow cushion",
+     "qtype": "synonym",
+     "ndcg10": 0.24417259386158974,
+     "mrr": 0.3333333333333333,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q22",
+     "query": "stainless steel saute pan",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 0.7
+    },
+    {
+     "qid": "Q23",
+     "query": "oak bookcase",
+     "qtype": "synonym",
+     "ndcg10": 0.9257857076266625,
+     "mrr": 1.0,
+     "recall20": 0.5
+    },
+    {
+     "qid": "Q24",
+     "query": "cotton laundry hamper",
+     "qtype": "synonym",
+     "ndcg10": 0.5543381521703316,
+     "mrr": 1.0,
+     "recall20": 0.07142857142857142
+    },
+    {
+     "qid": "Q25",
+     "query": "white comforter cover",
+     "qtype": "synonym",
+     "ndcg10": 0.7927151189711155,
+     "mrr": 1.0,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q26",
+     "query": "red settee",
+     "qtype": "synonym",
+     "ndcg10": 0.7383926693979339,
+     "mrr": 1.0,
+     "recall20": 0.25
+    },
+    {
+     "qid": "Q27",
+     "query": "standing lamp brass",
+     "qtype": "synonym",
+     "ndcg10": 0.9636452638863133,
+     "mrr": 1.0,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q28",
+     "query": "pink accent chair",
+     "qtype": "synonym",
+     "ndcg10": 0.6336881200980771,
+     "mrr": 1.0,
+     "recall20": 0.3
+    },
+    {
+     "qid": "Q29",
+     "query": "black work table",
+     "qtype": "synonym",
+     "ndcg10": 0.6733631040619498,
+     "mrr": 1.0,
+     "recall20": 0.3
+    },
+    {
+     "qid": "Q30",
+     "query": "beige jute carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.7384064990551985,
+     "mrr": 0.3333333333333333,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q31",
+     "query": "velvat sofa",
+     "qtype": "typo",
+     "ndcg10": 0.8413117128178323,
+     "mrr": 1.0,
+     "recall20": 0.35294117647058826
+    },
+    {
+     "qid": "Q32",
+     "query": "cofee table marbel",
+     "qtype": "typo",
+     "ndcg10": 0.9636452638863133,
+     "mrr": 1.0,
+     "recall20": 0.65
+    },
+    {
+     "qid": "Q33",
+     "query": "scented candel",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q34",
+     "query": "linnen curtian",
+     "qtype": "typo",
+     "ndcg10": 0.8145234431747223,
+     "mrr": 1.0,
+     "recall20": 0.6
+    },
+    {
+     "qid": "Q35",
+     "query": "porcelin dinner plate",
+     "qtype": "typo",
+     "ndcg10": 0.9636452638863133,
+     "mrr": 1.0,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q36",
+     "query": "bleu rug",
+     "qtype": "typo",
+     "ndcg10": 0.53612343392999,
+     "mrr": 0.07692307692307693,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q37",
+     "query": "wal clock oak",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q38",
+     "query": "knive set",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q39",
+     "query": "rattn armchiar",
+     "qtype": "typo",
+     "ndcg10": 0.8441884824631554,
+     "mrr": 1.0,
+     "recall20": 0.6875
+    },
+    {
+     "qid": "Q40",
+     "query": "fleese throw blanket",
+     "qtype": "typo",
+     "ndcg10": 0.9636452638863133,
+     "mrr": 1.0,
+     "recall20": 0.75
+    },
+    {
+     "qid": "Q41",
+     "query": "sofa under $600",
+     "qtype": "filter",
+     "ndcg10": 0.9328014837325641,
+     "mrr": 1.0,
+     "recall20": 0.6
+    },
+    {
+     "qid": "Q42",
+     "query": "rug under $100 in stock",
+     "qtype": "filter",
+     "ndcg10": 0.528474894033799,
+     "mrr": 1.0,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q43",
+     "query": "green table lamp under $50",
+     "qtype": "filter",
+     "ndcg10": 0.7214339161682044,
+     "mrr": 1.0,
+     "recall20": 0.8
+    },
+    {
+     "qid": "Q44",
+     "query": "mug in stock",
+     "qtype": "filter",
+     "ndcg10": 0.9270201848786107,
+     "mrr": 1.0,
+     "recall20": 0.9
+    },
+    {
+     "qid": "Q45",
+     "query": "desk between $200 and $400",
+     "qtype": "filter",
+     "ndcg10": 0.7004399371842955,
+     "mrr": 1.0,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q46",
+     "query": "bed frame over $700",
+     "qtype": "filter",
+     "ndcg10": 0.5786918437363445,
+     "mrr": 1.0,
+     "recall20": 0.5
+    },
+    {
+     "qid": "Q47",
+     "query": "white bath towel under $30 in stock",
+     "qtype": "filter",
+     "ndcg10": 0.40634405877024815,
+     "mrr": 0.08333333333333333,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q48",
+     "query": "black floor lamp under $100",
+     "qtype": "filter",
+     "ndcg10": 0.5082971400537497,
+     "mrr": 0.5,
+     "recall20": 0.6
+    },
+    {
+     "qid": "Q49",
+     "query": "dining chair in stock under $120",
+     "qtype": "filter",
+     "ndcg10": 0.3949382268225733,
+     "mrr": 0.25,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q50",
+     "query": "terracotta vase under $40",
+     "qtype": "filter",
+     "ndcg10": 0.11596914151750251,
+     "mrr": 0.0,
+     "recall20": 0.0
+    },
+    {
+     "qid": "Q51",
+     "query": "cozy wool blanket for the couch",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 0.65
+    },
+    {
+     "qid": "Q52",
+     "query": "pillow for my navy sofa",
+     "qtype": "descriptive",
+     "ndcg10": 0.4288398090337664,
+     "mrr": 0.5,
+     "recall20": 0.36363636363636365
+    },
+    {
+     "qid": "Q53",
+     "query": "scandinavian dining chair oak",
+     "qtype": "descriptive",
+     "ndcg10": 0.9278511210730239,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q54",
+     "query": "boho rattan mirror for hallway",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q55",
+     "query": "minimalist white desk for home office",
+     "qtype": "descriptive",
+     "ndcg10": 0.8280997236041946,
+     "mrr": 0.2,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q56",
+     "query": "rustic farmhouse wall clock",
+     "qtype": "descriptive",
+     "ndcg10": 0.7620671921111579,
+     "mrr": 1.0,
+     "recall20": 0.8
+    },
+    {
+     "qid": "Q57",
+     "query": "non stick pan for induction",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q58",
+     "query": "soft cotton sheets cover for bed",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q59",
+     "query": "bedside lamp with fabric shade",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q60",
+     "query": "coastal blue curtains for bedroom",
+     "qtype": "descriptive",
+     "ndcg10": 0.5921767482452862,
+     "mrr": 0.0,
+     "recall20": 0.0
+    }
+   ]
+  },
+  "hybrid": {
+   "label": "Hybrid (RRF)",
+   "ndcg10": 0.7927599692948591,
+   "mrr": 0.8423881673881674,
+   "recall20": 0.6833531705222882,
+   "by_type": {
+    "exact": {
+     "ndcg10": 0.9341719141496916,
+     "mrr": 1.0,
+     "recall20": 0.8637757667169432
+    },
+    "synonym": {
+     "ndcg10": 0.707878454017561,
+     "mrr": 0.7888888888888889,
+     "recall20": 0.4226984126984127
+    },
+    "typo": {
+     "ndcg10": 0.8340584496224577,
+     "mrr": 0.8590909090909091,
+     "recall20": 0.6540441176470588
+    },
+    "filter": {
+     "ndcg10": 0.5891907998862959,
+     "mrr": 0.6976190476190476,
+     "recall20": 0.62
+    },
+    "descriptive": {
+     "ndcg10": 0.8702350140095225,
+     "mrr": 0.8142857142857143,
+     "recall20": 0.8963636363636364
+    }
+   },
+   "latency": {
+    "p50_ms": 3.9949394999325705,
+    "p95_ms": 4.367339300029016,
+    "mean_ms": 3.885689820006064,
+    "n": 300,
+    "qps_single_thread": 257.35456156365035
+   },
+   "top10_in_stock_rate": 0.8366666666666667,
+   "top10_mean_margin": 0.32303333333333334,
+   "per_query": [
+    {
+     "qid": "Q01",
+     "query": "blue velvet sofa",
+     "qtype": "exact",
+     "ndcg10": 0.9569724424042461,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q02",
+     "query": "oak coffee table",
+     "qtype": "exact",
+     "ndcg10": 0.7993894716181981,
+     "mrr": 1.0,
+     "recall20": 0.6923076923076923
+    },
+    {
+     "qid": "Q03",
+     "query": "wool area rug",
+     "qtype": "exact",
+     "ndcg10": 0.8861107236627898,
+     "mrr": 1.0,
+     "recall20": 0.4117647058823529
+    },
+    {
+     "qid": "Q04",
+     "query": "cast iron skillet",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q05",
+     "query": "ceramic table lamp",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q06",
+     "query": "linen duvet cover",
+     "qtype": "exact",
+     "ndcg10": 0.918402774836493,
+     "mrr": 1.0,
+     "recall20": 0.5
+    },
+    {
+     "qid": "Q07",
+     "query": "rattan storage basket",
+     "qtype": "exact",
+     "ndcg10": 0.837249027877849,
+     "mrr": 1.0,
+     "recall20": 0.7692307692307693
+    },
+    {
+     "qid": "Q08",
+     "query": "brass wall mirror",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q09",
+     "query": "glass vase",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q10",
+     "query": "stoneware mug",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q11",
+     "query": "metal bookshelf",
+     "qtype": "exact",
+     "ndcg10": 0.8686882228144656,
+     "mrr": 1.0,
+     "recall20": 0.9166666666666666
+    },
+    {
+     "qid": "Q12",
+     "query": "velvet throw pillow",
+     "qtype": "exact",
+     "ndcg10": 0.9202182025407148,
+     "mrr": 1.0,
+     "recall20": 0.6666666666666666
+    },
+    {
+     "qid": "Q13",
+     "query": "bamboo bath towel",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q14",
+     "query": "leather armchair",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q15",
+     "query": "industrial floor lamp",
+     "qtype": "exact",
+     "ndcg10": 0.8255478464906179,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q16",
+     "query": "navy couch",
+     "qtype": "synonym",
+     "ndcg10": 0.5342113877819714,
+     "mrr": 0.16666666666666666,
+     "recall20": 0.2857142857142857
+    },
+    {
+     "qid": "Q17",
+     "query": "grey carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.7942341723963247,
+     "mrr": 1.0,
+     "recall20": 0.5
+    },
+    {
+     "qid": "Q18",
+     "query": "gray linen drapes",
+     "qtype": "synonym",
+     "ndcg10": 0.556687757203818,
+     "mrr": 0.0,
+     "recall20": 0.0
+    },
+    {
+     "qid": "Q19",
+     "query": "green coffee cup",
+     "qtype": "synonym",
+     "ndcg10": 0.7506476731939237,
+     "mrr": 1.0,
+     "recall20": 0.3333333333333333
+    },
+    {
+     "qid": "Q20",
+     "query": "wool throw",
+     "qtype": "synonym",
+     "ndcg10": 0.7116179486056783,
+     "mrr": 1.0,
+     "recall20": 0.65
+    },
+    {
+     "qid": "Q21",
+     "query": "yellow cushion",
+     "qtype": "synonym",
+     "ndcg10": 0.2294373540811403,
+     "mrr": 0.3333333333333333,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q22",
+     "query": "stainless steel saute pan",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 0.9
+    },
+    {
+     "qid": "Q23",
+     "query": "oak bookcase",
+     "qtype": "synonym",
+     "ndcg10": 0.9257857076266625,
+     "mrr": 1.0,
+     "recall20": 0.5
+    },
+    {
+     "qid": "Q24",
+     "query": "cotton laundry hamper",
+     "qtype": "synonym",
+     "ndcg10": 0.5543381521703316,
+     "mrr": 1.0,
+     "recall20": 0.07142857142857142
+    },
+    {
+     "qid": "Q25",
+     "query": "white comforter cover",
+     "qtype": "synonym",
+     "ndcg10": 0.7927151189711155,
+     "mrr": 1.0,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q26",
+     "query": "red settee",
+     "qtype": "synonym",
+     "ndcg10": 0.7383926693979339,
+     "mrr": 1.0,
+     "recall20": 0.25
+    },
+    {
+     "qid": "Q27",
+     "query": "standing lamp brass",
+     "qtype": "synonym",
+     "ndcg10": 0.9636452638863133,
+     "mrr": 1.0,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q28",
+     "query": "pink accent chair",
+     "qtype": "synonym",
+     "ndcg10": 0.6715476763577279,
+     "mrr": 1.0,
+     "recall20": 0.3
+    },
+    {
+     "qid": "Q29",
+     "query": "black work table",
+     "qtype": "synonym",
+     "ndcg10": 0.6715476763577279,
+     "mrr": 1.0,
+     "recall20": 0.3
+    },
+    {
+     "qid": "Q30",
+     "query": "beige jute carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.7233682522327463,
+     "mrr": 0.3333333333333333,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q31",
+     "query": "velvat sofa",
+     "qtype": "typo",
+     "ndcg10": 0.7163466872026852,
+     "mrr": 1.0,
+     "recall20": 0.35294117647058826
+    },
+    {
+     "qid": "Q32",
+     "query": "cofee table marbel",
+     "qtype": "typo",
+     "ndcg10": 0.7065667631018759,
+     "mrr": 0.5,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q33",
+     "query": "scented candel",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q34",
+     "query": "linnen curtian",
+     "qtype": "typo",
+     "ndcg10": 0.8145234431747223,
+     "mrr": 1.0,
+     "recall20": 0.6
+    },
+    {
+     "qid": "Q35",
+     "query": "porcelin dinner plate",
+     "qtype": "typo",
+     "ndcg10": 0.8073096811609782,
+     "mrr": 1.0,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q36",
+     "query": "bleu rug",
+     "qtype": "typo",
+     "ndcg10": 0.53612343392999,
+     "mrr": 0.09090909090909091,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q37",
+     "query": "wal clock oak",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q38",
+     "query": "knive set",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q39",
+     "query": "rattn armchiar",
+     "qtype": "typo",
+     "ndcg10": 0.8441884824631554,
+     "mrr": 1.0,
+     "recall20": 0.6875
+    },
+    {
+     "qid": "Q40",
+     "query": "fleese throw blanket",
+     "qtype": "typo",
+     "ndcg10": 0.91552600519117,
+     "mrr": 1.0,
+     "recall20": 0.65
+    },
+    {
+     "qid": "Q41",
+     "query": "sofa under $600",
+     "qtype": "filter",
+     "ndcg10": 0.8511428531302928,
+     "mrr": 1.0,
+     "recall20": 0.6
+    },
+    {
+     "qid": "Q42",
+     "query": "rug under $100 in stock",
+     "qtype": "filter",
+     "ndcg10": 0.4758798336368661,
+     "mrr": 0.5,
+     "recall20": 0.4
+    },
+    {
+     "qid": "Q43",
+     "query": "green table lamp under $50",
+     "qtype": "filter",
+     "ndcg10": 0.7110056152568044,
+     "mrr": 1.0,
+     "recall20": 0.8
+    },
+    {
+     "qid": "Q44",
+     "query": "mug in stock",
+     "qtype": "filter",
+     "ndcg10": 0.9432106656105238,
+     "mrr": 1.0,
+     "recall20": 0.9
+    },
+    {
+     "qid": "Q45",
+     "query": "desk between $200 and $400",
+     "qtype": "filter",
+     "ndcg10": 0.6459078330137655,
+     "mrr": 1.0,
+     "recall20": 0.55
+    },
+    {
+     "qid": "Q46",
+     "query": "bed frame over $700",
+     "qtype": "filter",
+     "ndcg10": 0.5913582558332506,
+     "mrr": 1.0,
+     "recall20": 0.5
+    },
+    {
+     "qid": "Q47",
+     "query": "white bath towel under $30 in stock",
+     "qtype": "filter",
+     "ndcg10": 0.4849645992365586,
+     "mrr": 0.14285714285714285,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q48",
+     "query": "black floor lamp under $100",
+     "qtype": "filter",
+     "ndcg10": 0.6405765805117183,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q49",
+     "query": "dining chair in stock under $120",
+     "qtype": "filter",
+     "ndcg10": 0.43189262111567556,
+     "mrr": 0.3333333333333333,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q50",
+     "query": "terracotta vase under $40",
+     "qtype": "filter",
+     "ndcg10": 0.11596914151750251,
+     "mrr": 0.0,
+     "recall20": 0.0
+    },
+    {
+     "qid": "Q51",
+     "query": "cozy wool blanket for the couch",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 0.8
+    },
+    {
+     "qid": "Q52",
+     "query": "pillow for my navy sofa",
+     "qtype": "descriptive",
+     "ndcg10": 0.4288398090337664,
+     "mrr": 0.5,
+     "recall20": 0.36363636363636365
+    },
+    {
+     "qid": "Q53",
+     "query": "scandinavian dining chair oak",
+     "qtype": "descriptive",
+     "ndcg10": 0.9926584476583946,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q54",
+     "query": "boho rattan mirror for hallway",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q55",
+     "query": "minimalist white desk for home office",
+     "qtype": "descriptive",
+     "ndcg10": 0.8834752335283013,
+     "mrr": 0.5,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q56",
+     "query": "rustic farmhouse wall clock",
+     "qtype": "descriptive",
+     "ndcg10": 0.711965097411398,
+     "mrr": 1.0,
+     "recall20": 0.8
+    },
+    {
+     "qid": "Q57",
+     "query": "non stick pan for induction",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q58",
+     "query": "soft cotton sheets cover for bed",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q59",
+     "query": "bedside lamp with fabric shade",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q60",
+     "query": "coastal blue curtains for bedroom",
+     "qtype": "descriptive",
+     "ndcg10": 0.6854115524633646,
+     "mrr": 0.14285714285714285,
+     "recall20": 1.0
+    }
+   ]
+  },
+  "hybrid_qu": {
+   "label": "Hybrid + query understanding",
+   "ndcg10": 0.9014964781581564,
+   "mrr": 0.9755555555555555,
+   "recall20": 0.9789814814814815,
+   "by_type": {
+    "exact": {
+     "ndcg10": 0.9878443256677932,
+     "mrr": 1.0,
+     "recall20": 0.9925925925925926
+    },
+    "synonym": {
+     "ndcg10": 0.8191711472751355,
+     "mrr": 1.0,
+     "recall20": 0.9733333333333334
+    },
+    "typo": {
+     "ndcg10": 0.9803346490627313,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    "filter": {
+     "ndcg10": 0.8617334811749409,
+     "mrr": 0.9333333333333333,
+     "recall20": 0.95
+    },
+    "descriptive": {
+     "ndcg10": 0.8563875292968731,
+     "mrr": 0.92,
+     "recall20": 0.975
+    }
+   },
+   "latency": {
+    "p50_ms": 4.213715499986392,
+    "p95_ms": 6.328412850052701,
+    "mean_ms": 4.412983659999175,
+    "n": 300,
+    "qps_single_thread": 226.60405681180043
+   },
+   "top10_in_stock_rate": 0.8416666666666667,
+   "top10_mean_margin": 0.31455,
+   "per_query": [
+    {
+     "qid": "Q01",
+     "query": "blue velvet sofa",
+     "qtype": "exact",
+     "ndcg10": 0.8603982493088184,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q02",
+     "query": "oak coffee table",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q03",
+     "query": "wool area rug",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q04",
+     "query": "cast iron skillet",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q05",
+     "query": "ceramic table lamp",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q06",
+     "query": "linen duvet cover",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q07",
+     "query": "rattan storage basket",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q08",
+     "query": "brass wall mirror",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q09",
+     "query": "glass vase",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q10",
+     "query": "stoneware mug",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q11",
+     "query": "metal bookshelf",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q12",
+     "query": "velvet throw pillow",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q13",
+     "query": "bamboo bath towel",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q14",
+     "query": "leather armchair",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q15",
+     "query": "industrial floor lamp",
+     "qtype": "exact",
+     "ndcg10": 0.9572666357080803,
+     "mrr": 1.0,
+     "recall20": 0.8888888888888888
+    },
+    {
+     "qid": "Q16",
+     "query": "navy couch",
+     "qtype": "synonym",
+     "ndcg10": 0.7323368942534072,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q17",
+     "query": "grey carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.7509807192951679,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q18",
+     "query": "gray linen drapes",
+     "qtype": "synonym",
+     "ndcg10": 0.892176692608681,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q19",
+     "query": "green coffee cup",
+     "qtype": "synonym",
+     "ndcg10": 0.7910867096438672,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q20",
+     "query": "wool throw",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q21",
+     "query": "yellow cushion",
+     "qtype": "synonym",
+     "ndcg10": 0.6847705426883541,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q22",
+     "query": "stainless steel saute pan",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q23",
+     "query": "oak bookcase",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q24",
+     "query": "cotton laundry hamper",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q25",
+     "query": "white comforter cover",
+     "qtype": "synonym",
+     "ndcg10": 0.8117839906225176,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q26",
+     "query": "red settee",
+     "qtype": "synonym",
+     "ndcg10": 0.7509807192951679,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q27",
+     "query": "standing lamp brass",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 0.7
+    },
+    {
+     "qid": "Q28",
+     "query": "pink accent chair",
+     "qtype": "synonym",
+     "ndcg10": 0.7846170207230129,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q29",
+     "query": "black work table",
+     "qtype": "synonym",
+     "ndcg10": 0.5352543167750639,
+     "mrr": 1.0,
+     "recall20": 0.9
+    },
+    {
+     "qid": "Q30",
+     "query": "beige jute carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.5535796032217934,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q31",
+     "query": "velvat sofa",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q32",
+     "query": "cofee table marbel",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q33",
+     "query": "scented candel",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q34",
+     "query": "linnen curtian",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q35",
+     "query": "porcelin dinner plate",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q36",
+     "query": "bleu rug",
+     "qtype": "typo",
+     "ndcg10": 0.8033464906273123,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q37",
+     "query": "wal clock oak",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q38",
+     "query": "knive set",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q39",
+     "query": "rattn armchiar",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q40",
+     "query": "fleese throw blanket",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q41",
+     "query": "sofa under $600",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q42",
+     "query": "rug under $100 in stock",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q43",
+     "query": "green table lamp under $50",
+     "qtype": "filter",
+     "ndcg10": 0.7721942595915336,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q44",
+     "query": "mug in stock",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q45",
+     "query": "desk between $200 and $400",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q46",
+     "query": "bed frame over $700",
+     "qtype": "filter",
+     "ndcg10": 0.6020360231717871,
+     "mrr": 1.0,
+     "recall20": 0.5
+    },
+    {
+     "qid": "Q47",
+     "query": "white bath towel under $30 in stock",
+     "qtype": "filter",
+     "ndcg10": 0.8865613677260855,
+     "mrr": 0.3333333333333333,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q48",
+     "query": "black floor lamp under $100",
+     "qtype": "filter",
+     "ndcg10": 0.8117839906225176,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q49",
+     "query": "dining chair in stock under $120",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q50",
+     "query": "terracotta vase under $40",
+     "qtype": "filter",
+     "ndcg10": 0.5447591706374854,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q51",
+     "query": "cozy wool blanket for the couch",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q52",
+     "query": "pillow for my navy sofa",
+     "qtype": "descriptive",
+     "ndcg10": 0.3628476202104144,
+     "mrr": 0.2,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q53",
+     "query": "scandinavian dining chair oak",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q54",
+     "query": "boho rattan mirror for hallway",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q55",
+     "query": "minimalist white desk for home office",
+     "qtype": "descriptive",
+     "ndcg10": 0.5894718996232325,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q56",
+     "query": "rustic farmhouse wall clock",
+     "qtype": "descriptive",
+     "ndcg10": 0.711965097411398,
+     "mrr": 1.0,
+     "recall20": 0.8
+    },
+    {
+     "qid": "Q57",
+     "query": "non stick pan for induction",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q58",
+     "query": "soft cotton sheets cover for bed",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q59",
+     "query": "bedside lamp with fabric shade",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 0.95
+    },
+    {
+     "qid": "Q60",
+     "query": "coastal blue curtains for bedroom",
+     "qtype": "descriptive",
+     "ndcg10": 0.8995906757236866,
+     "mrr": 1.0,
+     "recall20": 1.0
+    }
+   ]
+  },
+  "full": {
+   "label": "Hybrid + QU + rerank",
+   "ndcg10": 0.9319858838535,
+   "mrr": 0.9916666666666667,
+   "recall20": 0.9814031339031339,
+   "by_type": {
+    "exact": {
+     "ndcg10": 0.9847257604933859,
+     "mrr": 1.0,
+     "recall20": 0.98005698005698
+    },
+    "synonym": {
+     "ndcg10": 0.8909190626809084,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    "typo": {
+     "ndcg10": 0.9811783990622518,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    "filter": {
+     "ndcg10": 0.9089509686209559,
+     "mrr": 1.0,
+     "recall20": 0.945
+    },
+    "descriptive": {
+     "ndcg10": 0.8883187006763511,
+     "mrr": 0.95,
+     "recall20": 0.9733333333333334
+    }
+   },
+   "latency": {
+    "p50_ms": 5.265989999998055,
+    "p95_ms": 6.69835234995162,
+    "mean_ms": 5.376479486669344,
+    "n": 300,
+    "qps_single_thread": 185.9953157971568
+   },
+   "top10_in_stock_rate": 0.9683333333333334,
+   "top10_mean_margin": 0.3193166666666667,
+   "per_query": [
+    {
+     "qid": "Q01",
+     "query": "blue velvet sofa",
+     "qtype": "exact",
+     "ndcg10": 0.8625468942573076,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q02",
+     "query": "oak coffee table",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q03",
+     "query": "wool area rug",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q04",
+     "query": "cast iron skillet",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 0.9230769230769231
+    },
+    {
+     "qid": "Q05",
+     "query": "ceramic table lamp",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q06",
+     "query": "linen duvet cover",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q07",
+     "query": "rattan storage basket",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q08",
+     "query": "brass wall mirror",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q09",
+     "query": "glass vase",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q10",
+     "query": "stoneware mug",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q11",
+     "query": "metal bookshelf",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q12",
+     "query": "velvet throw pillow",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q13",
+     "query": "bamboo bath towel",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q14",
+     "query": "leather armchair",
+     "qtype": "exact",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q15",
+     "query": "industrial floor lamp",
+     "qtype": "exact",
+     "ndcg10": 0.9083395131434802,
+     "mrr": 1.0,
+     "recall20": 0.7777777777777778
+    },
+    {
+     "qid": "Q16",
+     "query": "navy couch",
+     "qtype": "synonym",
+     "ndcg10": 0.8926092545636211,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q17",
+     "query": "grey carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.7509807192951679,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q18",
+     "query": "gray linen drapes",
+     "qtype": "synonym",
+     "ndcg10": 0.9608567780998015,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q19",
+     "query": "green coffee cup",
+     "qtype": "synonym",
+     "ndcg10": 0.8615728115459882,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q20",
+     "query": "wool throw",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q21",
+     "query": "yellow cushion",
+     "qtype": "synonym",
+     "ndcg10": 0.8117839906225176,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q22",
+     "query": "stainless steel saute pan",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q23",
+     "query": "oak bookcase",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q24",
+     "query": "cotton laundry hamper",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q25",
+     "query": "white comforter cover",
+     "qtype": "synonym",
+     "ndcg10": 0.8117839906225176,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q26",
+     "query": "red settee",
+     "qtype": "synonym",
+     "ndcg10": 0.7509807192951679,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q27",
+     "query": "standing lamp brass",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q28",
+     "query": "pink accent chair",
+     "qtype": "synonym",
+     "ndcg10": 0.9337457765456111,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q29",
+     "query": "black work table",
+     "qtype": "synonym",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q30",
+     "query": "beige jute carpet",
+     "qtype": "synonym",
+     "ndcg10": 0.5894718996232325,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q31",
+     "query": "velvat sofa",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q32",
+     "query": "cofee table marbel",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q33",
+     "query": "scented candel",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q34",
+     "query": "linnen curtian",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q35",
+     "query": "porcelin dinner plate",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q36",
+     "query": "bleu rug",
+     "qtype": "typo",
+     "ndcg10": 0.8117839906225176,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q37",
+     "query": "wal clock oak",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q38",
+     "query": "knive set",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q39",
+     "query": "rattn armchiar",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q40",
+     "query": "fleese throw blanket",
+     "qtype": "typo",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q41",
+     "query": "sofa under $600",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q42",
+     "query": "rug under $100 in stock",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q43",
+     "query": "green table lamp under $50",
+     "qtype": "filter",
+     "ndcg10": 0.8117839906225176,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q44",
+     "query": "mug in stock",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q45",
+     "query": "desk between $200 and $400",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q46",
+     "query": "bed frame over $700",
+     "qtype": "filter",
+     "ndcg10": 0.6541577143420061,
+     "mrr": 1.0,
+     "recall20": 0.45
+    },
+    {
+     "qid": "Q47",
+     "query": "white bath towel under $30 in stock",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q48",
+     "query": "black floor lamp under $100",
+     "qtype": "filter",
+     "ndcg10": 0.8117839906225176,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q49",
+     "query": "dining chair in stock under $120",
+     "qtype": "filter",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q50",
+     "query": "terracotta vase under $40",
+     "qtype": "filter",
+     "ndcg10": 0.8117839906225176,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q51",
+     "query": "cozy wool blanket for the couch",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q52",
+     "query": "pillow for my navy sofa",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q53",
+     "query": "scandinavian dining chair oak",
+     "qtype": "descriptive",
+     "ndcg10": 0.9278511210730239,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q54",
+     "query": "boho rattan mirror for hallway",
+     "qtype": "descriptive",
+     "ndcg10": 0.795809427426257,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q55",
+     "query": "minimalist white desk for home office",
+     "qtype": "descriptive",
+     "ndcg10": 0.5894718996232325,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q56",
+     "query": "rustic farmhouse wall clock",
+     "qtype": "descriptive",
+     "ndcg10": 0.6704638829173106,
+     "mrr": 0.5,
+     "recall20": 0.7333333333333333
+    },
+    {
+     "qid": "Q57",
+     "query": "non stick pan for induction",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q58",
+     "query": "soft cotton sheets cover for bed",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q59",
+     "query": "bedside lamp with fabric shade",
+     "qtype": "descriptive",
+     "ndcg10": 1.0,
+     "mrr": 1.0,
+     "recall20": 1.0
+    },
+    {
+     "qid": "Q60",
+     "query": "coastal blue curtains for bedroom",
+     "qtype": "descriptive",
+     "ndcg10": 0.8995906757236866,
+     "mrr": 1.0,
+     "recall20": 1.0
+    }
+   ]
+  }
+ },
+ "autocomplete_latency": {
+  "p50_ms": 0.002064499994958169,
+  "p95_ms": 0.004877349948628762,
+  "mean_ms": 0.002555469998242188,
+  "n": 100,
+  "qps_single_thread": 391317.44872288173
+ }
+}
